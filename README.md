@@ -10,6 +10,7 @@
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white) 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
+
 ## Machine learning and Data Science
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
@@ -75,7 +76,7 @@ Hello! I'm [*savagetech56*](https://github.com/johntezali56), a passionate devel
 
 Here are some of the latest repositories I am working on:
 
-- [Premium auto script](https://github.com/savagetech56/Toxic-tech)
+- [ULTRATECH MD BOT](https://github.com/johntezali56/UltraTech-MD)
 
 🎯 Contributions & Achievements
 
@@ -87,7 +88,7 @@ Here are some of the latest repositories I am working on:
 
 Feel free to reach out to me via:
 - Email: *alisavage83@gmail.com*
-- Telegram: [@ToxicSavage](https://telegram.com/username)
+- Telegram: [@Yourhighnes_s](https://telegram.com/username)
 
 You can can reach me directly [here](https://wa.me/254716637803).
 
